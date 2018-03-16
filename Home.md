@@ -1,4 +1,4 @@
-Welcome to the kenya-rc wiki!
+Welcome to the More-Recipes wiki!
 
 ## Branch Naming Convention
 
